@@ -1,0 +1,85 @@
+[
+  {
+    "slug": "living",
+    "motif": "sofa",
+    "name": { "en": "Living", "ta": "வரவேற்பறை", "hi": "लिविंग", "ml": "ലിവിംഗ്", "te": "లివింగ్", "kn": "ಲಿವಿಂಗ್", "fr": "Salon", "de": "Wohnzimmer" },
+    "subs": [
+      { "slug": "carved-sofas", "name": { "en": "Carved Sofas", "ta": "செதுக்கிய சோபாக்கள்", "hi": "नक्काशीदार सोफ़े", "ml": "കൊത്തുപണി സോഫകൾ", "te": "చెక్కిన సోఫాలు", "kn": "ಕೆತ್ತಿದ ಸೋಫಾಗಳು", "fr": "Canapés sculptés", "de": "Geschnitzte Sofas" } },
+      { "slug": "diwans", "name": { "en": "Diwans & Thinnai", "ta": "திவான் & திண்ணை", "hi": "दीवान", "ml": "ദിവാൻ", "te": "దివాన్", "kn": "ದಿವಾನ್", "fr": "Divans", "de": "Diwane" } },
+      { "slug": "coffee-tables", "name": { "en": "Coffee Tables", "ta": "காபி மேசைகள்", "hi": "कॉफ़ी टेबल", "ml": "കോഫി ടേബിളുകൾ", "te": "కాఫీ టేబుళ్లు", "kn": "ಕಾಫಿ ಟೇಬಲ್‌ಗಳು", "fr": "Tables basses", "de": "Couchtische" } },
+      { "slug": "tv-units", "name": { "en": "TV Units", "ta": "டிவி அலமாரிகள்", "hi": "टीवी यूनिट", "ml": "ടിവി യൂണിറ്റുകൾ", "te": "టీవీ యూనిట్లు", "kn": "ಟಿವಿ ಯೂನಿಟ್‌ಗಳು", "fr": "Meubles TV", "de": "TV-Möbel" } },
+      { "slug": "chairs", "name": { "en": "Raja Chairs", "ta": "ராஜா நாற்காலிகள்", "hi": "राजा कुर्सियाँ", "ml": "രാജ കസേരകൾ", "te": "రాజా కుర్చీలు", "kn": "ರಾಜ ಕುರ್ಚಿಗಳು", "fr": "Fauteuils royaux", "de": "Königsstühle" } }
+    ]
+  },
+  {
+    "slug": "bedroom",
+    "motif": "bed",
+    "name": { "en": "Bedroom", "ta": "படுக்கையறை", "hi": "बेडरूम", "ml": "കിടപ്പുമുറി", "te": "పడకగది", "kn": "ಮಲಗುವ ಕೋಣೆ", "fr": "Chambre", "de": "Schlafzimmer" },
+    "subs": [
+      { "slug": "carved-beds", "name": { "en": "Carved Beds", "ta": "செதுக்கிய கட்டில்கள்", "hi": "नक्काशीदार पलंग", "ml": "കൊത്തുപണി കട്ടിലുകൾ", "te": "చెక్కిన మంచాలు", "kn": "ಕೆತ್ತಿದ ಮಂಚಗಳು", "fr": "Lits sculptés", "de": "Geschnitzte Betten" } },
+      { "slug": "wardrobes", "name": { "en": "Wardrobes", "ta": "அலமாரிகள்", "hi": "अलमारी", "ml": "അലമാരകൾ", "te": "వార్డ్‌రోబ్‌లు", "kn": "ವಾರ್ಡ್‌ರೋಬ್‌ಗಳು", "fr": "Armoires", "de": "Kleiderschränke" } },
+      { "slug": "dressing-tables", "name": { "en": "Dressing Tables", "ta": "அலங்கார மேசைகள்", "hi": "ड्रेसिंग टेबल", "ml": "ഡ്രസ്സിംഗ് ടേബിളുകൾ", "te": "డ్రెస్సింగ్ టేబుళ్లు", "kn": "ಡ್ರೆಸ್ಸಿಂಗ್ ಟೇಬಲ್‌ಗಳು", "fr": "Coiffeuses", "de": "Schminktische" } },
+      { "slug": "petti", "name": { "en": "Petti & Trunks", "ta": "பெட்டி & பேழைகள்", "hi": "संदूक", "ml": "പെട്ടികൾ", "te": "పెట్టెలు", "kn": "ಪೆಟ್ಟಿಗೆಗಳು", "fr": "Coffres", "de": "Truhen" } }
+    ]
+  },
+  {
+    "slug": "dining",
+    "motif": "dining",
+    "name": { "en": "Dining", "ta": "உணவறை", "hi": "डाइनिंग", "ml": "ഡൈനിംഗ്", "te": "డైనింగ్", "kn": "ಡೈನಿಂಗ್", "fr": "Salle à manger", "de": "Esszimmer" },
+    "subs": [
+      { "slug": "dining-sets", "name": { "en": "Dining Sets", "ta": "உணவு மேசை தொகுப்புகள்", "hi": "डाइनिंग सेट", "ml": "ഡൈനിംഗ് സെറ്റുകൾ", "te": "డైనింగ్ సెట్లు", "kn": "ಡೈನಿಂಗ್ ಸೆಟ್‌ಗಳು", "fr": "Ensembles repas", "de": "Essgruppen" } },
+      { "slug": "dining-chairs", "name": { "en": "Dining Chairs", "ta": "உணவு நாற்காலிகள்", "hi": "डाइनिंग कुर्सियाँ", "ml": "ഡൈനിംഗ് കസേരകൾ", "te": "డైనింగ్ కుర్చీలు", "kn": "ಡೈನಿಂಗ್ ಕುರ್ಚಿಗಳು", "fr": "Chaises", "de": "Esszimmerstühle" } },
+      { "slug": "sideboards", "name": { "en": "Sideboards & Crockery", "ta": "பாத்திர அலமாரிகள்", "hi": "साइडबोर्ड", "ml": "സൈഡ്‌ബോർഡുകൾ", "te": "సైడ్‌బోర్డులు", "kn": "ಸೈಡ್‌ಬೋರ್ಡ್‌ಗಳು", "fr": "Buffets", "de": "Sideboards" } }
+    ]
+  },
+  {
+    "slug": "pooja",
+    "motif": "mandapam",
+    "name": { "en": "Pooja Room", "ta": "பூஜை அறை", "hi": "पूजा घर", "ml": "പൂജാമുറി", "te": "పూజ గది", "kn": "ಪೂಜಾ ಕೋಣೆ", "fr": "Espace prière", "de": "Gebetsraum" },
+    "subs": [
+      { "slug": "pooja-mandapam", "name": { "en": "Pooja Mandapam", "ta": "பூஜை மண்டபம்", "hi": "पूजा मंडपम", "ml": "പൂജാ മണ്ഡപം", "te": "పూజ మండపం", "kn": "ಪೂಜಾ ಮಂಟಪ", "fr": "Mandapam", "de": "Mandapam" } },
+      { "slug": "pooja-doors", "name": { "en": "Pooja Room Doors", "ta": "பூஜை அறை கதவுகள்", "hi": "पूजा दरवाज़े", "ml": "പൂജാമുറി വാതിലുകൾ", "te": "పూజ గది తలుపులు", "kn": "ಪೂಜಾ ಬಾಗಿಲುಗಳು", "fr": "Portes de prière", "de": "Gebetsraumtüren" } },
+      { "slug": "altars", "name": { "en": "Altars & Peetams", "ta": "பீடங்கள்", "hi": "पीठ", "ml": "പീഠങ്ങൾ", "te": "పీఠాలు", "kn": "ಪೀಠಗಳು", "fr": "Autels", "de": "Altäre" } }
+    ]
+  },
+  {
+    "slug": "doors-pillars",
+    "motif": "door",
+    "name": { "en": "Doors & Pillars", "ta": "கதவுகள் & தூண்கள்", "hi": "दरवाज़े और स्तंभ", "ml": "വാതിലുകളും തൂണുകളും", "te": "తలుపులు & స్తంభాలు", "kn": "ಬಾಗಿಲು & ಕಂಬಗಳು", "fr": "Portes & Piliers", "de": "Türen & Säulen" },
+    "subs": [
+      { "slug": "main-doors", "name": { "en": "Chettinad Main Doors", "ta": "செட்டிநாடு தலைவாசல்", "hi": "चेट्टिनाड मुख्य द्वार", "ml": "ചെട്ടിനാട് പ്രധാന വാതിൽ", "te": "చెట్టినాడ్ ప్రధాన ద్వారాలు", "kn": "ಚೆಟ್ಟಿನಾಡ್ ಮುಖ್ಯ ಬಾಗಿಲು", "fr": "Portes Chettinad", "de": "Chettinad-Haustüren" } },
+      { "slug": "door-frames", "name": { "en": "Door Frames (Nilai)", "ta": "நிலைக்கால்", "hi": "चौखट", "ml": "കട്ടിളകൾ", "te": "ద్వారబంధాలు", "kn": "ಬಾಗಿಲ ಚೌಕಟ್ಟು", "fr": "Encadrements", "de": "Türrahmen" } },
+      { "slug": "pillars", "name": { "en": "Pillars (Thoon)", "ta": "தூண்கள்", "hi": "स्तंभ", "ml": "തൂണുകൾ", "te": "స్తంభాలు", "kn": "ಕಂಬಗಳು", "fr": "Piliers", "de": "Säulen" } },
+      { "slug": "windows", "name": { "en": "Windows & Jharokhas", "ta": "சன்னல்கள்", "hi": "झरोखे", "ml": "ജനാലകൾ", "te": "కిటికీలు", "kn": "ಕಿಟಕಿಗಳು", "fr": "Fenêtres", "de": "Fenster" } }
+    ]
+  },
+  {
+    "slug": "wall-decor",
+    "motif": "panel",
+    "name": { "en": "Wall Décor", "ta": "சுவர் அலங்காரம்", "hi": "दीवार सजावट", "ml": "ചുമർ അലങ്കാരം", "te": "గోడ అలంకరణ", "kn": "ಗೋಡೆ ಅಲಂಕಾರ", "fr": "Décor mural", "de": "Wanddeko" },
+    "subs": [
+      { "slug": "wall-panels", "name": { "en": "Wall Panels", "ta": "சுவர் பலகைகள்", "hi": "वॉल पैनल", "ml": "ചുമർ പാനലുകൾ", "te": "వాల్ ప్యానెళ్లు", "kn": "ವಾಲ್ ಪ್ಯಾನೆಲ್‌ಗಳು", "fr": "Panneaux muraux", "de": "Wandpaneele" } },
+      { "slug": "mirrors", "name": { "en": "Carved Mirrors", "ta": "செதுக்கிய கண்ணாடிகள்", "hi": "नक्काशीदार दर्पण", "ml": "കൊത്തുപണി കണ്ണാടികൾ", "te": "చెక్కిన అద్దాలు", "kn": "ಕೆತ್ತಿದ ಕನ್ನಡಿಗಳು", "fr": "Miroirs sculptés", "de": "Geschnitzte Spiegel" } },
+      { "slug": "ceiling", "name": { "en": "Ceiling Hangings", "ta": "கூரை தொங்கல்கள்", "hi": "छत सजावट", "ml": "മേൽക്കൂര തൂക്കുകൾ", "te": "పైకప్పు వేలాడేవి", "kn": "ಚಾವಣಿ ತೂಗು", "fr": "Suspensions", "de": "Deckenbehang" } }
+    ]
+  },
+  {
+    "slug": "statues-gifts",
+    "motif": "elephant",
+    "name": { "en": "Statues & Gifts", "ta": "சிலைகள் & பரிசுகள்", "hi": "मूर्तियाँ और उपहार", "ml": "ശില്പങ്ങളും സമ്മാനങ്ങളും", "te": "విగ్రహాలు & బహుమతులు", "kn": "ವಿಗ್ರಹ & ಉಡುಗೊರೆ", "fr": "Statues & Cadeaux", "de": "Statuen & Geschenke" },
+    "subs": [
+      { "slug": "statues", "name": { "en": "Statues & Yali", "ta": "சிலைகள் & யாளி", "hi": "मूर्तियाँ और याली", "ml": "ശില്പങ്ങളും യാളിയും", "te": "విగ్రహాలు & యాళి", "kn": "ವಿಗ್ರಹ & ಯಾಳಿ", "fr": "Statues & Yali", "de": "Statuen & Yali" } },
+      { "slug": "wedding-gifts", "name": { "en": "Wedding Gifts", "ta": "திருமணப் பரிசுகள்", "hi": "शादी के उपहार", "ml": "വിവാഹ സമ്മാനങ്ങൾ", "te": "పెళ్లి బహుమతులు", "kn": "ಮದುವೆ ಉಡುಗೊರೆ", "fr": "Cadeaux de mariage", "de": "Hochzeitsgeschenke" } },
+      { "slug": "table-top", "name": { "en": "Table-top Décor", "ta": "மேசை அலங்காரம்", "hi": "टेबल सजावट", "ml": "മേശ അലങ്കാരം", "te": "టేబుల్ అలంకరణ", "kn": "ಟೇಬಲ್ ಅಲಂಕಾರ", "fr": "Déco de table", "de": "Tischdeko" } }
+    ]
+  },
+  {
+    "slug": "swings-outdoor",
+    "motif": "swing",
+    "name": { "en": "Oonjal & Outdoor", "ta": "ஊஞ்சல் & வெளிப்புறம்", "hi": "झूला और आउटडोर", "ml": "ഊഞ്ഞാലും ഔട്ട്ഡോറും", "te": "ఉయ్యాల & అవుట్‌డోర్", "kn": "ಉಯ್ಯಾಲೆ & ಹೊರಾಂಗಣ", "fr": "Balançoires", "de": "Schaukeln & Garten" },
+    "subs": [
+      { "slug": "oonjal", "name": { "en": "Oonjal Swings", "ta": "ஊஞ்சல்கள்", "hi": "झूले", "ml": "ഊഞ്ഞാലുകൾ", "te": "ఉయ్యాలలు", "kn": "ಉಯ್ಯಾಲೆಗಳು", "fr": "Balançoires", "de": "Schaukeln" } },
+      { "slug": "garden-benches", "name": { "en": "Garden Benches", "ta": "தோட்ட இருக்கைகள்", "hi": "गार्डन बेंच", "ml": "ഉദ്യാന ബെഞ്ചുകൾ", "te": "తోట బెంచీలు", "kn": "ಉದ್ಯಾನ ಬೆಂಚುಗಳು", "fr": "Bancs de jardin", "de": "Gartenbänke" } }
+    ]
+  }
+]

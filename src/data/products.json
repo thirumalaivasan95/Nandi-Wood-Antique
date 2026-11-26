@@ -1,0 +1,290 @@
+[
+  {
+    "slug": "meenakshi-gopuram-main-door",
+    "category": "doors-pillars", "sub": "main-doors", "motif": "door",
+    "name": { "en": "Meenakshi Gopuram – Chettinad Main Door", "ta": "மீனாட்சி கோபுரம் – செட்டிநாடு தலைவாசல்", "hi": "मीनाक्षी गोपुरम – चेट्टिनाड मुख्य द्वार" },
+    "price": 285000, "mrp": 320000, "size": "8 ft × 4.5 ft", "wood": "Burma Teak",
+    "tags": ["best", "new"], "rating": 5, "reviews": 41, "leadTime": "45–60 days",
+    "description": { "en": "A grand double-leaf entrance door carved in seasoned Burma teak. Twin gopuram arches crown the frame, Ashta-Lakshmi panels guard each leaf, and hand-forged brass studs complete the Chettinad mansion look.", "ta": "பதப்படுத்திய பர்மா தேக்கில் செதுக்கப்பட்ட இரட்டைக் கதவு. கோபுர வளைவுகள், அஷ்டலட்சுமி பலகைகள், பித்தளைக் குமிழ்கள் கொண்ட செட்டிநாடு அரண்மனை அழகு." },
+    "images": []
+  },
+  {
+    "slug": "ashta-lakshmi-door-frame",
+    "category": "doors-pillars", "sub": "door-frames", "motif": "door",
+    "name": { "en": "Ashta Lakshmi – Nilai Door Frame", "ta": "அஷ்டலட்சுமி – நிலைக்கால்", "hi": "अष्ट लक्ष्मी – चौखट" },
+    "price": 148000, "size": "7.5 ft × 4 ft", "wood": "Burma Teak",
+    "tags": ["best"], "rating": 5, "reviews": 18, "leadTime": "30–45 days",
+    "description": { "en": "A traditional nilai (door frame) with Gaja-Lakshmi at the lintel and eight forms of Lakshmi carved down the jambs. Auspicious for griha pravesam.", "ta": "நிலைப்படியில் கஜலட்சுமி, பக்கவாட்டில் அஷ்டலட்சுமி செதுக்கிய பாரம்பரிய நிலைக்கால். கிரகப்பிரவேசத்திற்கு உகந்தது." },
+    "images": []
+  },
+  {
+    "slug": "yali-temple-pillar",
+    "category": "doors-pillars", "sub": "pillars", "motif": "pillar",
+    "name": { "en": "Yali Temple Pillar", "ta": "யாளித் தூண்", "hi": "याली मंदिर स्तंभ" },
+    "price": 96000, "size": "9 ft height", "wood": "Vengai (Kino)",
+    "tags": ["limited"], "rating": 5, "reviews": 9, "leadTime": "40 days",
+    "description": { "en": "Inspired by the thousand-pillar hall of Meenakshi Amman Temple, this pillar features a rearing Yali, lotus capital and a turned base with bead-and-reel moulding.", "ta": "மீனாட்சி அம்மன் கோயிலின் ஆயிரங்கால் மண்டபத்தை நினைவூட்டும் யாளி, தாமரை மேல்பகுதி கொண்ட தூண்." },
+    "images": []
+  },
+  {
+    "slug": "lotus-base-round-pillar",
+    "category": "doors-pillars", "sub": "pillars", "motif": "pillar",
+    "name": { "en": "Lotus Base Round Pillar", "ta": "தாமரை அடித்தூண்", "hi": "कमल आधार स्तंभ" },
+    "price": 42000, "mrp": 48000, "size": "8 ft height", "wood": "Teak",
+    "tags": ["deal", "new"], "rating": 4.8, "reviews": 22, "leadTime": "21 days",
+    "description": { "en": "A turned round pillar with petal-carved lotus base and capital. Perfect for verandahs, thinnai and courtyard homes.", "ta": "தாமரை இதழ் அடிப்பகுதியுடன் உருண்டைத் தூண். திண்ணை, முற்றம் உள்ள வீடுகளுக்கு ஏற்றது." },
+    "images": []
+  },
+  {
+    "slug": "kili-jharokha-window",
+    "category": "doors-pillars", "sub": "windows", "motif": "window",
+    "name": { "en": "Kili Jharokha Window", "ta": "கிளி சன்னல்", "hi": "किली झरोखा खिड़की" },
+    "price": 38500, "size": "4 ft × 3 ft", "wood": "Teak",
+    "tags": ["new"], "rating": 4.9, "reviews": 7, "leadTime": "25 days",
+    "description": { "en": "An arched window with parrot (kili) jaali work and brass-fitted shutters, inspired by Chettinad courtyard windows.", "ta": "கிளி ஜாலி வேலைப்பாடுடன் வளைந்த சன்னல், பித்தளை பொருத்தங்கள்." },
+    "images": []
+  },
+  {
+    "slug": "gopuram-pooja-mandapam",
+    "category": "pooja", "sub": "pooja-mandapam", "motif": "mandapam",
+    "name": { "en": "Gopuram Pooja Mandapam", "ta": "கோபுர பூஜை மண்டபம்", "hi": "गोपुरम पूजा मंडपम" },
+    "price": 68000, "mrp": 79000, "size": "5 ft × 3 ft × 2 ft", "wood": "Burma Teak",
+    "tags": ["best", "deal"], "rating": 5, "reviews": 56, "leadTime": "30 days",
+    "description": { "en": "A complete home temple with a tiered gopuram crown, twin pillars with hanging bells, lotus peetam and storage drawers beneath.", "ta": "அடுக்கு கோபுரம், மணிகள் தொங்கும் இரட்டைத் தூண்கள், தாமரைப் பீடம், கீழே இழுப்பறைகள் கொண்ட முழுமையான வீட்டுக் கோயில்." },
+    "images": []
+  },
+  {
+    "slug": "mini-chettinad-mandapam",
+    "category": "pooja", "sub": "pooja-mandapam", "motif": "mandapam",
+    "name": { "en": "Mini Chettinad Mandapam", "ta": "சிறு செட்டிநாடு மண்டபம்", "hi": "मिनी चेट्टिनाड मंडपम" },
+    "price": 14500, "mrp": 18900, "size": "26 × 13 × 12 in", "wood": "Teak",
+    "tags": ["deal", "best"], "rating": 4.9, "reviews": 120, "leadTime": "Ready to ship",
+    "description": { "en": "Compact wall-mount or table-top mandapam for apartments. Hand-finished with natural wax polish.", "ta": "அடுக்குமாடி வீடுகளுக்கான சிறிய மண்டபம். இயற்கை மெழுகு மெருகு." },
+    "images": []
+  },
+  {
+    "slug": "nagarathar-pooja-door",
+    "category": "pooja", "sub": "pooja-doors", "motif": "door",
+    "name": { "en": "Nagarathar Pooja Room Door", "ta": "நகரத்தார் பூஜை அறை கதவு", "hi": "नगरथार पूजा द्वार" },
+    "price": 72000, "size": "6.5 ft × 3 ft", "wood": "Burma Teak",
+    "tags": ["new"], "rating": 5, "reviews": 14, "leadTime": "35 days",
+    "description": { "en": "Twin-leaf pooja door with brass bells, conch-and-chakra panels and a carved kalasam crown.", "ta": "பித்தளை மணிகள், சங்கு சக்கர பலகைகள், கலசம் கொண்ட இரட்டை பூஜை கதவு." },
+    "images": []
+  },
+  {
+    "slug": "kamala-peetam",
+    "category": "pooja", "sub": "altars", "motif": "lotus",
+    "name": { "en": "Kamala Peetam Altar", "ta": "கமல பீடம்", "hi": "कमल पीठ" },
+    "price": 6800, "size": "12 × 12 × 4 in", "wood": "Teak",
+    "tags": ["best"], "rating": 4.9, "reviews": 88, "leadTime": "Ready to ship",
+    "description": { "en": "A three-tier lotus pedestal for idols and lamps, carved from a single teak block.", "ta": "ஒரே தேக்குக் கட்டையில் செதுக்கிய மூன்றடுக்கு தாமரைப் பீடம்." },
+    "images": []
+  },
+  {
+    "slug": "raja-carved-sofa",
+    "category": "living", "sub": "carved-sofas", "motif": "sofa",
+    "name": { "en": "Maharaja Carved Sofa (3+1+1)", "ta": "மகாராஜா செதுக்கிய சோபா", "hi": "महाराजा नक्काशीदार सोफ़ा" },
+    "price": 189000, "mrp": 215000, "size": "3 seater + 2 chairs", "wood": "Teak",
+    "tags": ["best", "deal"], "rating": 4.9, "reviews": 34, "leadTime": "45 days",
+    "description": { "en": "A royal sofa set with peacock-crest backrests, lion-paw legs and silk upholstery in your choice of colour.", "ta": "மயில் முதுகு, சிங்கக் கால்கள், பட்டு மெத்தை கொண்ட அரச சோபா தொகுப்பு." },
+    "images": []
+  },
+  {
+    "slug": "thinnai-diwan",
+    "category": "living", "sub": "diwans", "motif": "sofa",
+    "name": { "en": "Thinnai Diwan", "ta": "திண்ணை திவான்", "hi": "थिन्नई दीवान" },
+    "price": 64000, "size": "6 ft × 2.5 ft", "wood": "Rosewood",
+    "tags": ["new"], "rating": 4.8, "reviews": 12, "leadTime": "30 days",
+    "description": { "en": "A low carved diwan inspired by the thinnai verandahs of old Madurai streets, with bolster cushions.", "ta": "பழைய மதுரைத் தெருக்களின் திண்ணையை நினைவூட்டும் தாழ்வான திவான்." },
+    "images": []
+  },
+  {
+    "slug": "yanai-coffee-table",
+    "category": "living", "sub": "coffee-tables", "motif": "elephant",
+    "name": { "en": "Yaanai Coffee Table", "ta": "யானை காபி மேசை", "hi": "हाथी कॉफ़ी टेबल" },
+    "price": 34500, "mrp": 41000, "size": "42 × 24 × 18 in", "wood": "Teak",
+    "tags": ["deal"], "rating": 4.8, "reviews": 27, "leadTime": "20 days",
+    "description": { "en": "Four carved elephants hold up a glass-topped teak table with a lotus medallion centre.", "ta": "நான்கு யானைகள் தாங்கும் கண்ணாடி மேற்பரப்பு தேக்கு மேசை." },
+    "images": []
+  },
+  {
+    "slug": "chettinad-tv-unit",
+    "category": "living", "sub": "tv-units", "motif": "cabinet",
+    "name": { "en": "Chettinad TV Unit", "ta": "செட்டிநாடு டிவி அலமாரி", "hi": "चेट्टिनाड टीवी यूनिट" },
+    "price": 52000, "size": "6 ft × 1.5 ft × 2 ft", "wood": "Teak",
+    "tags": ["new"], "rating": 4.7, "reviews": 19, "leadTime": "25 days",
+    "description": { "en": "Low media console with carved arch shutters, brass latches and cable management.", "ta": "வளைவுக் கதவுகள், பித்தளைத் தாழ்ப்பாள்கள் கொண்ட தாழ்வான டிவி அலமாரி." },
+    "images": []
+  },
+  {
+    "slug": "simhasana-raja-chair",
+    "category": "living", "sub": "chairs", "motif": "chair",
+    "name": { "en": "Simhasana Raja Chair", "ta": "சிம்மாசன ராஜா நாற்காலி", "hi": "सिंहासन राजा कुर्सी" },
+    "price": 46000, "size": "5 ft height", "wood": "Rosewood",
+    "tags": ["limited", "best"], "rating": 5, "reviews": 16, "leadTime": "30 days",
+    "description": { "en": "A throne-like chair with lion armrests and a peacock-fan backrest – a statement piece for any hall.", "ta": "சிங்கக் கைப்பிடி, மயில் விசிறி முதுகு கொண்ட சிம்மாசனம் போன்ற நாற்காலி." },
+    "images": []
+  },
+  {
+    "slug": "kalyana-poster-bed",
+    "category": "bedroom", "sub": "carved-beds", "motif": "bed",
+    "name": { "en": "Kalyana Four-Poster Bed", "ta": "கல்யாண நான்கு தூண் கட்டில்", "hi": "कल्याण चार-स्तंभ पलंग" },
+    "price": 168000, "mrp": 195000, "size": "King · 6.5 × 6 ft", "wood": "Burma Teak",
+    "tags": ["best", "deal"], "rating": 5, "reviews": 29, "leadTime": "45 days",
+    "description": { "en": "A four-poster bridal bed with parrot finials, a carved headboard of Meenakshi Thirukalyanam and under-bed storage.", "ta": "கிளி முனைகள், மீனாட்சி திருக்கல்யாணம் செதுக்கிய தலைப்பலகை கொண்ட மணமக்கள் கட்டில்." },
+    "images": []
+  },
+  {
+    "slug": "mayil-queen-bed",
+    "category": "bedroom", "sub": "carved-beds", "motif": "bed",
+    "name": { "en": "Mayil Queen Bed", "ta": "மயில் கட்டில்", "hi": "मयूर क्वीन पलंग" },
+    "price": 98000, "size": "Queen · 6.5 × 5 ft", "wood": "Teak",
+    "tags": ["new"], "rating": 4.8, "reviews": 11, "leadTime": "30 days",
+    "description": { "en": "Twin peacocks face each other across the headboard of this elegant queen bed.", "ta": "தலைப்பலகையில் எதிரெதிரே இரு மயில்கள்." },
+    "images": []
+  },
+  {
+    "slug": "chettinad-wardrobe",
+    "category": "bedroom", "sub": "wardrobes", "motif": "cabinet",
+    "name": { "en": "Chettinad 3-Door Wardrobe", "ta": "செட்டிநாடு 3 கதவு அலமாரி", "hi": "चेट्टिनाड 3-दरवाज़ा अलमारी" },
+    "price": 124000, "size": "7 ft × 5 ft × 2 ft", "wood": "Teak",
+    "tags": ["best"], "rating": 4.8, "reviews": 21, "leadTime": "40 days",
+    "description": { "en": "Three carved doors with mirror panel, locker, and traditional brass handles.", "ta": "கண்ணாடி, லாக்கர், பித்தளைக் கைப்பிடிகளுடன் மூன்று கதவு அலமாரி." },
+    "images": []
+  },
+  {
+    "slug": "andal-dressing-table",
+    "category": "bedroom", "sub": "dressing-tables", "motif": "mirror",
+    "name": { "en": "Andal Dressing Table", "ta": "ஆண்டாள் அலங்கார மேசை", "hi": "अंडाल ड्रेसिंग टेबल" },
+    "price": 42000, "mrp": 48500, "size": "5.5 ft height", "wood": "Teak",
+    "tags": ["deal"], "rating": 4.7, "reviews": 15, "leadTime": "25 days",
+    "description": { "en": "Arched mirror framed by creepers and parrots, with drawers for jewellery.", "ta": "கொடிகள், கிளிகள் சூழ்ந்த வளைவுக் கண்ணாடி, நகைப் பெட்டிகளுடன்." },
+    "images": []
+  },
+  {
+    "slug": "nagarathar-petti",
+    "category": "bedroom", "sub": "petti", "motif": "petti",
+    "name": { "en": "Nagarathar Petti Trunk", "ta": "நகரத்தார் பெட்டி", "hi": "नगरथार संदूक" },
+    "price": 28000, "size": "36 × 18 × 20 in", "wood": "Teak + Brass",
+    "tags": ["limited"], "rating": 5, "reviews": 9, "leadTime": "20 days",
+    "description": { "en": "A heirloom trunk with brass corner fittings and a hand-forged lock, as carried in Chettiar weddings.", "ta": "செட்டியார் திருமணச் சீர்ப் பெட்டி போன்ற பித்தளைப் பூட்டுடன் பாரம்பரியப் பெட்டி." },
+    "images": []
+  },
+  {
+    "slug": "virundhu-dining-set",
+    "category": "dining", "sub": "dining-sets", "motif": "dining",
+    "name": { "en": "Virundhu 6-Seater Dining Set", "ta": "விருந்து 6 இருக்கை உணவு மேசை", "hi": "विरुंधु 6-सीटर डाइनिंग सेट" },
+    "price": 142000, "mrp": 165000, "size": "6 ft table + 6 chairs", "wood": "Teak",
+    "tags": ["best", "deal"], "rating": 4.9, "reviews": 31, "leadTime": "35 days",
+    "description": { "en": "A banquet table with carved apron, lotus legs and six high-back chairs.", "ta": "செதுக்கிய விளிம்பு, தாமரைக் கால்கள், ஆறு உயர் முதுகு நாற்காலிகள்." },
+    "images": []
+  },
+  {
+    "slug": "kodi-dining-chair",
+    "category": "dining", "sub": "dining-chairs", "motif": "chair",
+    "name": { "en": "Kodi Creeper Dining Chair (Pair)", "ta": "கொடி உணவு நாற்காலி (இணை)", "hi": "कोडी डाइनिंग कुर्सी (जोड़ी)" },
+    "price": 26000, "size": "Pair", "wood": "Teak",
+    "tags": ["new"], "rating": 4.7, "reviews": 8, "leadTime": "20 days",
+    "description": { "en": "Pair of dining chairs with creeper-carved backrests and cane seats.", "ta": "கொடி செதுக்கிய முதுகு, பிரம்பு இருக்கை கொண்ட நாற்காலி இணை." },
+    "images": []
+  },
+  {
+    "slug": "kalasam-sideboard",
+    "category": "dining", "sub": "sideboards", "motif": "cabinet",
+    "name": { "en": "Kalasam Crockery Sideboard", "ta": "கலசம் பாத்திர அலமாரி", "hi": "कलशम साइडबोर्ड" },
+    "price": 58000, "size": "5 ft × 1.5 ft × 3 ft", "wood": "Teak",
+    "tags": ["limited"], "rating": 4.9, "reviews": 6, "leadTime": "30 days",
+    "description": { "en": "A sideboard with kalasam-carved doors and glass display niches for brass and silverware.", "ta": "கலசம் செதுக்கிய கதவுகள், பித்தளைப் பாத்திரங்களுக்கான கண்ணாடி அலமாரி." },
+    "images": []
+  },
+  {
+    "slug": "meenakshi-thirukalyanam-panel",
+    "category": "wall-decor", "sub": "wall-panels", "motif": "panel",
+    "name": { "en": "Meenakshi Thirukalyanam – Wall Panel", "ta": "மீனாட்சி திருக்கல்யாணம் – சுவர் பலகை", "hi": "मीनाक्षी तिरुकल्याणम – वॉल पैनल" },
+    "price": 33500, "size": "640 × 495 × 38 mm", "wood": "Burma Teak",
+    "tags": ["best", "limited"], "rating": 5, "reviews": 47, "leadTime": "15 days",
+    "description": { "en": "The divine wedding of Meenakshi and Sundareswarar with Vishnu giving away the bride – Madurai's most beloved scene.", "ta": "மீனாட்சி – சுந்தரேஸ்வரர் திருமணம், திருமால் தாரைவார்க்கும் காட்சி." },
+    "images": []
+  },
+  {
+    "slug": "sri-chakra-panel",
+    "category": "wall-decor", "sub": "wall-panels", "motif": "lotus",
+    "name": { "en": "Sri Chakra – Wall Panel", "ta": "ஸ்ரீ சக்கரம் – சுவர் பலகை", "hi": "श्री चक्र – वॉल पैनल" },
+    "price": 6800, "size": "300 × 300 × 21 mm", "wood": "Teak",
+    "tags": ["best", "new"], "rating": 4.9, "reviews": 103, "leadTime": "Ready to ship",
+    "description": { "en": "Sacred geometry with layered lotus petals, carved in relief and finished in natural wax.", "ta": "அடுக்குத் தாமரை இதழ்களுடன் புனித வடிவியல்." },
+    "images": []
+  },
+  {
+    "slug": "mayil-mirror",
+    "category": "wall-decor", "sub": "mirrors", "motif": "mirror",
+    "name": { "en": "Mayil Peacock Mirror", "ta": "மயில் கண்ணாடி", "hi": "मयूर दर्पण" },
+    "price": 18500, "mrp": 22000, "size": "36 × 24 in", "wood": "Teak",
+    "tags": ["deal", "new"], "rating": 4.8, "reviews": 25, "leadTime": "15 days",
+    "description": { "en": "An arched mirror topped with a carved peacock and trailing creepers.", "ta": "மேலே மயில், கொடிகள் சூழ்ந்த வளைவுக் கண்ணாடி." },
+    "images": []
+  },
+  {
+    "slug": "kalasa-ceiling-bell",
+    "category": "wall-decor", "sub": "ceiling", "motif": "bell",
+    "name": { "en": "Kalasa Ceiling Hanging with Bells", "ta": "கலச மணித் தொங்கல்", "hi": "कलश घंटी लटकन" },
+    "price": 9800, "size": "24 in drop", "wood": "Teak + Brass",
+    "tags": ["new"], "rating": 4.7, "reviews": 13, "leadTime": "10 days",
+    "description": { "en": "A lotus ceiling rose with brass bells – perfect above a pooja room or entrance.", "ta": "பித்தளை மணிகளுடன் தாமரைக் கூரைத் தொங்கல்." },
+    "images": []
+  },
+  {
+    "slug": "gaja-yali-statue",
+    "category": "statues-gifts", "sub": "statues", "motif": "elephant",
+    "name": { "en": "Gaja Yali Statue", "ta": "கஜ யாளி சிலை", "hi": "गज याली मूर्ति" },
+    "price": 128500, "size": "720 × 280 × 310 mm", "wood": "Burma Teak",
+    "tags": ["limited", "best"], "rating": 5, "reviews": 10, "leadTime": "40 days",
+    "description": { "en": "The mythical Gaja Yali – lion body, elephant trunk – guardian of Dravidian temples, carved in the round.", "ta": "சிங்க உடல், யானைத் தும்பிக்கை – திராவிடக் கோயில்களின் காவலன்." },
+    "images": []
+  },
+  {
+    "slug": "nandi-statue",
+    "category": "statues-gifts", "sub": "statues", "motif": "nandi",
+    "name": { "en": "Nandi – Sacred Bull Statue", "ta": "நந்தி சிலை", "hi": "नंदी मूर्ति" },
+    "price": 24500, "mrp": 28000, "size": "18 × 8 × 14 in", "wood": "Teak",
+    "tags": ["best", "deal"], "rating": 5, "reviews": 64, "leadTime": "Ready to ship",
+    "description": { "en": "Our namesake – a seated Nandi with temple bells, garlands and a calm, devoted gaze toward Shiva.", "ta": "எங்கள் பெயரின் அடையாளம் – மணிகள், மாலைகளுடன் அமர்ந்த நந்தி." },
+    "images": []
+  },
+  {
+    "slug": "kuthuvilakku-wedding-gift",
+    "category": "statues-gifts", "sub": "wedding-gifts", "motif": "lamp",
+    "name": { "en": "Kuthuvilakku Wedding Gift Panel", "ta": "குத்துவிளக்கு திருமணப் பரிசு", "hi": "कुथुविलक्कु शादी उपहार" },
+    "price": 4200, "mrp": 5200, "size": "10 × 6 in", "wood": "Teak",
+    "tags": ["deal", "best"], "rating": 4.9, "reviews": 142, "leadTime": "Ready to ship",
+    "description": { "en": "A carved lamp panel with space to engrave the couple's names – a blessing for a lifetime.", "ta": "மணமக்கள் பெயர் பொறிக்கக்கூடிய குத்துவிளக்கு பலகை." },
+    "images": []
+  },
+  {
+    "slug": "annapakshi-table-top",
+    "category": "statues-gifts", "sub": "table-top", "motif": "peacock",
+    "name": { "en": "Annapakshi Table-top", "ta": "அன்னப்பட்சி மேசை அலங்காரம்", "hi": "अन्नपक्षी टेबल सजावट" },
+    "price": 3600, "size": "8 × 4 × 6 in", "wood": "Teak",
+    "tags": ["new"], "rating": 4.8, "reviews": 37, "leadTime": "Ready to ship",
+    "description": { "en": "The mythical swan of plenty, carved in teak – an auspicious desk or showcase piece.", "ta": "செல்வத்தின் அடையாளமான அன்னப்பட்சி." },
+    "images": []
+  },
+  {
+    "slug": "chettinad-oonjal",
+    "category": "swings-outdoor", "sub": "oonjal", "motif": "swing",
+    "name": { "en": "Chettinad Oonjal Swing", "ta": "செட்டிநாடு ஊஞ்சல்", "hi": "चेट्टिनाड झूला" },
+    "price": 78000, "mrp": 92000, "size": "5 ft plank + brass chains", "wood": "Burma Teak",
+    "tags": ["best", "deal"], "rating": 5, "reviews": 52, "leadTime": "25 days",
+    "description": { "en": "A hand-carved oonjal with peacock backrest and solid brass chains – the heart of every South Indian home.", "ta": "மயில் முதுகு, பித்தளைச் சங்கிலிகளுடன் கைவினை ஊஞ்சல் – தென்னிந்திய இல்லத்தின் இதயம்." },
+    "images": []
+  },
+  {
+    "slug": "temple-garden-bench",
+    "category": "swings-outdoor", "sub": "garden-benches", "motif": "sofa",
+    "name": { "en": "Temple Garden Bench", "ta": "கோயில் தோட்ட இருக்கை", "hi": "मंदिर गार्डन बेंच" },
+    "price": 32000, "size": "5 ft", "wood": "Teak (weather-sealed)",
+    "tags": ["new"], "rating": 4.6, "reviews": 9, "leadTime": "20 days",
+    "description": { "en": "A weather-sealed teak bench with mandapam-style arms for gardens and courtyards.", "ta": "தோட்டம், முற்றத்திற்கான நீர் தாங்கும் தேக்கு இருக்கை." },
+    "images": []
+  }
+]

@@ -1,0 +1,32 @@
+{
+  "brand": "Nandi Sirpakalai",
+  "brandTamil": "நந்தி சிற்பக்கலை",
+  "whatsapp": "919999999999",
+  "phone": "+91 99999 99999",
+  "email": "hello@nandisirpakalai.com",
+  "address": "Workshop Street, Near Meenakshi Amman Temple, Madurai, Tamil Nadu 625001, India",
+  "hours": "Mon – Sat · 9:30 AM – 7:30 PM",
+  "mapUrl": "https://maps.google.com/?q=Meenakshi+Amman+Temple+Madurai",
+  "currency": "INR",
+  "social": {
+    "instagram": "https://instagram.com/",
+    "facebook": "https://facebook.com/",
+    "youtube": "https://youtube.com/",
+    "pinterest": "https://pinterest.com/"
+  },
+  "dealEndsAt": "2026-12-31T23:59:59+05:30",
+  "stats": [
+    { "value": 38, "suffix": "+", "key": "statYears" },
+    { "value": 4200, "suffix": "+", "key": "statPieces" },
+    { "value": 64, "suffix": "", "key": "statArtisans" },
+    { "value": 22, "suffix": "", "key": "statCountries" }
+  ],
+  "testimonials": [
+    { "name": "Karthik Raman", "place": "Chennai", "text": "Our Chettinad main door is the first thing every guest touches. The carving depth and the finish are simply world-class." },
+    { "name": "Priya Venkatesh", "place": "Bengaluru", "text": "The pooja mandapam arrived perfectly packed. The bells, the lotus base, the gopuram top – it feels like a small temple at home." },
+    { "name": "Arjun Menon", "place": "Kochi", "text": "We ordered a custom oonjal swing in Burma teak. They shared photos at every stage of carving. Truly honest craftsmen." },
+    { "name": "Meera & Sanjay", "place": "Singapore", "text": "Shipped overseas without a scratch. The Meenakshi Thirukalyanam panel was the highlight of our housewarming." },
+    { "name": "Lakshmi Narayanan", "place": "Madurai", "text": "Visited the workshop – watching the sthapathis carve a Yali pillar by hand was unforgettable. Prices are very fair." },
+    { "name": "Rahul Sharma", "place": "Delhi", "text": "Bought a carved dining set and sideboard. My home now looks like a Chettinad mansion. Five stars, no doubt." }
+  ]
+}
