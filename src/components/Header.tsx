@@ -83,7 +83,7 @@ export function Header() {
       <header className={`header ${scrolled ? 'scrolled' : ''}`} onMouseLeave={() => setHover(null)}>
         <div className="container header-top">
           <button className="icon-btn menu-toggle" onClick={() => setMobileOpen(true)} aria-label={t('menu')}><MenuIcon /></button>
-          <Link to="/" aria-label="Nandi Sirpakalai – home"><Logo /></Link>
+          <Link to="/" aria-label="Nandi Wood Antique – home"><Logo /></Link>
           <form className="search" onSubmit={submit} role="search">
             <input value={q} onChange={(e) => setQ(e.target.value)} placeholder={t('searchPlaceholder')} aria-label={t('searchPlaceholder')} />
             <button type="submit" aria-label="Search"><SearchIcon size={18} /></button>

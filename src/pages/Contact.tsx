@@ -10,7 +10,7 @@ export default function ContactPage() {
   const { t } = useI18n()
   const cards: [ReactNode, string, string, string?][] = [
     [<PhoneIcon size={26} />, t('call'), site.phone, `tel:${site.phone.replace(/\s/g, '')}`],
-    [<WhatsAppIcon size={26} />, t('whatsapp'), `+${site.whatsapp}`, waLink(t('waGreeting'))],
+    [<WhatsAppIcon size={26} />, t('whatsapp'), site.phone, waLink(t('waGreeting'))],
     [<MailIcon size={26} />, t('email'), site.email, `mailto:${site.email}`],
     [<ClockIcon size={26} />, t('hours'), site.hours],
   ]

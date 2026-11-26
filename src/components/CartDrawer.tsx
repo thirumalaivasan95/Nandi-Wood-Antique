@@ -95,7 +95,7 @@ export function CartDrawer() {
                 <div className="subtotal"><span>{t('subtotal')}</span><b>{formatPrice(subtotal)}</b></div>
                 <p className="note">{t('cartNote')}</p>
                 <a className="btn btn-wa btn-block" href={waLink(message)} target="_blank" rel="noreferrer"><WhatsAppIcon /> {t('sendEnquiry')}</a>
-                <a className="btn btn-outline btn-block" href={`mailto:${site.email}?subject=${encodeURIComponent('Order enquiry – Nandi Sirpakalai')}&body=${encodeURIComponent(message)}`}>
+                <a className="btn btn-outline btn-block" href={`mailto:${site.email}?subject=${encodeURIComponent('Order enquiry – Nandi Wood Antique')}&body=${encodeURIComponent(message)}`}>
                   <MailIcon size={18} /> {t('sendEmail')}
                 </a>
               </div>

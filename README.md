@@ -1,4 +1,4 @@
-# Nandi Sirpakalai – நந்தி சிற்பக்கலை
+# Nandi Wood Antique – நந்தி வுட் ஆண்டிக்
 
 Madurai temple-style storefront for hand-carved teak furniture, doors, pillars, pooja mandapams and sacred art.
 Built with React + Vite + TypeScript + Framer Motion. 8 languages, WhatsApp/email ordering, no backend needed.

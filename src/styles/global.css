@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Nandi Sirpakalai – Design system
+   Nandi Wood Antique – Design system
    Teak + temple gold + kumkum. Change the variables below to re-theme.
    ========================================================================== */
 :root {
@@ -854,7 +854,9 @@ html[data-lang='ta'] .hero h1, html[data-lang='ml'] .hero h1, html[data-lang='te
 /* ---------- Loader ---------- */
 .loader { position: fixed; inset: 0; z-index: 200; display: grid; place-items: center; background: radial-gradient(circle, #3a2011, #140a04 70%); }
 .loader-inner { display: grid; justify-items: center; gap: 18px; }
-.loader svg { width: 140px; height: 140px; }
+.loader-logo { width: 190px; height: 190px; filter: drop-shadow(0 0 40px rgba(228, 170, 80, 0.45)); }
+.heritage-art .emblem img { width: 100%; height: 100%; }
+.brand-emblem { box-shadow: 0 0 0 1px rgba(201, 162, 74, 0.5); }
 .loader .brand-name { font-size: 30px; }
 
 /* ---------- Responsive ---------- */

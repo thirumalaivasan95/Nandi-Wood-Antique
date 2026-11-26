@@ -1,62 +1,26 @@
 import { useId, type CSSProperties } from 'react'
 
-/* ---------- Nandi emblem (brand mark) ---------- */
-export function NandiEmblem({ className, style, draw = false }: { className?: string; style?: CSSProperties; draw?: boolean }) {
-  const id = useId().replace(/:/g, '')
-  const gold = `g${id}`
-  const wood = `w${id}`
-  const beads = Array.from({ length: 28 }, (_, i) => {
-    const a = (i / 28) * Math.PI * 2
-    return <circle key={i} cx={60 + Math.cos(a) * 51} cy={60 + Math.sin(a) * 51} r={1.9} fill={`url(#${gold})`} />
-  })
-  const strokeProps = draw ? { className: 'draw', pathLength: 1 } : {}
+/* ---------- Brand logo (replace public/images/logo.png to change it) ---------- */
+export function NandiEmblem({ className, style, small = false }: { className?: string; style?: CSSProperties; small?: boolean }) {
   return (
-    <svg viewBox="0 0 120 120" className={className} style={style} role="img" aria-label="Nandi Sirpakalai emblem">
-      <defs>
-        <linearGradient id={gold} x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0" stopColor="#fff1c4" />
-          <stop offset="0.35" stopColor="#e4c06a" />
-          <stop offset="0.7" stopColor="#a47e2c" />
-          <stop offset="1" stopColor="#f3dc9a" />
-        </linearGradient>
-        <radialGradient id={wood} cx="0.4" cy="0.35" r="0.8">
-          <stop offset="0" stopColor="#6b3c1c" />
-          <stop offset="1" stopColor="#1e0f07" />
-        </radialGradient>
-      </defs>
-      <circle cx="60" cy="60" r="57" fill={`url(#${wood})`} stroke={`url(#${gold})`} strokeWidth="2.5" {...strokeProps} />
-      {beads}
-      <circle cx="60" cy="60" r="45" fill="none" stroke={`url(#${gold})`} strokeWidth="1" opacity="0.8" {...strokeProps} />
-      <g transform="translate(60 62) scale(0.86) translate(-60 -60)" fill={`url(#${gold})`} stroke="#3a1d0b" strokeWidth="0.6">
-        <path d="M44 44C36 42 28 45 25 50C32 53 40 52 46 49Z" {...strokeProps} />
-        <path d="M76 44C84 42 92 45 95 50C88 53 80 52 74 49Z" {...strokeProps} />
-        <path d="M47 37C38 31 33 21 36 10C40 19 46 26 54 31Z" {...strokeProps} />
-        <path d="M73 37C82 31 87 21 84 10C80 19 74 26 66 31Z" {...strokeProps} />
-        <path d="M46 34Q60 27 74 34L72 66Q70 82 60 86Q50 82 48 66Z" {...strokeProps} />
-        <ellipse cx="60" cy="79" rx="10.5" ry="7" fill="#c9a24a" />
-        <circle cx="56" cy="80" r="1.7" fill="#3a1d0b" stroke="none" />
-        <circle cx="64" cy="80" r="1.7" fill="#3a1d0b" stroke="none" />
-        <ellipse cx="52.5" cy="52" rx="3.2" ry="2" fill="#2a1408" stroke="none" />
-        <ellipse cx="67.5" cy="52" rx="3.2" ry="2" fill="#2a1408" stroke="none" />
-        <g stroke="#fff8e6" strokeWidth="1.3" strokeLinecap="round">
-          <path d="M52 38.5h16M51.5 41.2h17M52 43.9h16" />
-        </g>
-        <circle cx="60" cy="47.5" r="2" fill="#c62f2a" stroke="none" />
-        <path d="M44 88Q60 99 76 88" fill="none" stroke="#c62f2a" strokeWidth="2.6" strokeDasharray="0.1 4.2" strokeLinecap="round" />
-        <path d="M55 95Q55 89 60 88.5Q65 89 65 95L66.5 97.5H53.5Z" />
-      </g>
-    </svg>
+    <img
+      src={small ? '/images/logo-192.png' : '/images/logo.png'}
+      alt="Nandi Wood Antique logo"
+      className={className}
+      style={{ borderRadius: '50%', aspectRatio: '1', objectFit: 'contain', ...style }}
+      draggable={false}
+    />
   )
 }
 
 export function Logo({ compact = false }: { compact?: boolean }) {
   return (
     <span className="brand">
-      <NandiEmblem className="brand-emblem" />
+      <NandiEmblem className="brand-emblem" small />
       {!compact && (
         <span className="brand-text">
-          <span className="brand-name gold-text">Nandi Sirpakalai</span>
-          <span className="brand-sub">நந்தி சிற்பக்கலை</span>
+          <span className="brand-name gold-text">Nandi Wood Antique</span>
+          <span className="brand-sub">நந்தி வுட் ஆண்டிக்</span>
         </span>
       )}
     </span>
