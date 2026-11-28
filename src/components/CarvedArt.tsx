@@ -5,6 +5,8 @@ type Ids = { L: string; G: string; K: string; M: string }
 const D = '#2a1408'
 const S = { fill: 'none', stroke: '#4a2610', strokeWidth: 1.4 } as const
 
+const LITE = typeof window !== 'undefined' && window.matchMedia('(hover: none), (pointer: coarse)').matches
+
 const range = (n: number) => Array.from({ length: n }, (_, i) => i)
 const petalD = (len: number, w: number) => `M0 0C${w} ${-len * 0.3} ${w} ${-len * 0.7} 0 ${-len}C${-w} ${-len * 0.7} ${-w} ${-len * 0.3} 0 0Z`
 
@@ -463,19 +465,21 @@ function CarvedArtBase({ motif, seed = motif, label }: { motif: Motif; seed?: st
             <stop offset="0" stopColor="#b3261e" />
             <stop offset="1" stopColor="#6e1410" />
           </linearGradient>
-          <filter id={`${M}carve`} x="-10%" y="-10%" width="120%" height="120%">
-            <feGaussianBlur in="SourceAlpha" stdDeviation="1.4" result="blur" />
-            <feSpecularLighting in="blur" surfaceScale="3.5" specularConstant="0.85" specularExponent="16" lightingColor="#ffe9bd" result="spec">
-              <fePointLight x={light.x} y={light.y} z="140" />
-            </feSpecularLighting>
-            <feComposite in="spec" in2="SourceAlpha" operator="in" result="specIn" />
-            <feComposite in="SourceGraphic" in2="specIn" operator="arithmetic" k1="0" k2="1" k3="0.75" k4="0" result="lit" />
-            <feDropShadow dx="1.5" dy="3" stdDeviation="2.2" floodColor="#0a0402" floodOpacity="0.75" />
-          </filter>
+          {!LITE && (
+            <filter id={`${M}carve`} x="-10%" y="-10%" width="120%" height="120%">
+              <feGaussianBlur in="SourceAlpha" stdDeviation="1.4" result="blur" />
+              <feSpecularLighting in="blur" surfaceScale="3.5" specularConstant="0.85" specularExponent="16" lightingColor="#ffe9bd" result="spec">
+                <fePointLight x={light.x} y={light.y} z="140" />
+              </feSpecularLighting>
+              <feComposite in="spec" in2="SourceAlpha" operator="in" result="specIn" />
+              <feComposite in="SourceGraphic" in2="specIn" operator="arithmetic" k1="0" k2="1" k3="0.75" k4="0" result="lit" />
+              <feDropShadow dx="1.5" dy="3" stdDeviation="2.2" floodColor="#0a0402" floodOpacity="0.75" />
+            </filter>
+          )}
         </defs>
         <rect x="7" y="7" width="186" height="226" rx="10" fill="none" stroke="#c9a24a" strokeOpacity="0.35" strokeWidth="1" />
         <rect x="11" y="11" width="178" height="218" rx="8" fill="none" stroke="#c9a24a" strokeOpacity="0.2" strokeDasharray="2 3" />
-        <g filter={`url(#${M}carve)`}>{MOTIFS[motif](ids)}</g>
+        <g filter={LITE ? undefined : `url(#${M}carve)`}>{MOTIFS[motif](ids)}</g>
       </svg>
     </div>
   )

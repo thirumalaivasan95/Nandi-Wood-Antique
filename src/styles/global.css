@@ -429,6 +429,10 @@ p { margin: 0; }
 .hero-spot { position: absolute; inset: 0; pointer-events: none; mix-blend-mode: screen; }
 .hero-kolam { position: absolute; width: 900px; height: 900px; left: -260px; top: 50%; translate: 0 -50%; color: var(--gold-500); opacity: 0.12; animation: spin 140s linear infinite; }
 @keyframes spin { to { rotate: 360deg; } }
+@media (hover: none), (pointer: coarse) {
+  .hero-kolam { animation: none; }
+  .hero-spot { display: none; }
+}
 .hero-inner { position: relative; z-index: 4; display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 40px; align-items: center; padding: 60px 0 120px; }
 .hero h1 { font-size: clamp(40px, 5.6vw, 82px); font-weight: 700; margin: 18px 0 22px; line-height: 1.05; }
 .word { display: inline-block; margin-right: 0.24em; padding-bottom: 0.06em; }
@@ -581,6 +585,9 @@ html[data-lang='ta'] .hero h1, html[data-lang='ml'] .hero h1, html[data-lang='te
   will-change: transform;
 }
 .card:hover { box-shadow: 0 0 0 1px rgba(201, 162, 74, 0.8), 0 34px 60px -28px rgba(58, 32, 17, 0.85); }
+@media (hover: none), (pointer: coarse) {
+  .card { transform-style: flat; will-change: auto; }
+}
 .card-media { position: relative; aspect-ratio: 1 / 1.05; margin: 10px 10px 0; border-radius: 12px; overflow: hidden; background: var(--teak-900); }
 .card-media > a > * { width: 100%; height: 100%; object-fit: cover; transition: transform 0.8s var(--ease); }
 .card:hover .card-media > a > * { transform: scale(1.07); }
