@@ -1,5 +1,5 @@
-import { motion, useMotionTemplate, useMotionValue, useScroll, useSpring, useTransform } from 'framer-motion'
-import { useEffect, useRef, useState, type ReactNode } from 'react'
+import { motion, useMotionTemplate, useMotionValue, useScroll, useSpring, useTransform, type MotionValue } from 'framer-motion'
+import { useEffect, useRef, useState, type PointerEvent, type ReactNode, type RefObject } from 'react'
 import { Link } from 'react-router-dom'
 import { CarvedArt } from '../components/CarvedArt'
 import { BoxIcon, ChevronIcon, ChiselIcon, ClockIcon, HandsIcon, PencilIcon, PinIcon, ShieldIcon, SparkleIcon, TreeIcon, TruckIcon } from '../components/Icons'
@@ -9,6 +9,7 @@ import { Petals } from '../components/Petals'
 import { ProductRow } from '../components/ProductCard'
 import { useI18n, type TKey } from '../i18n'
 import { byTag, categories, inCategory, site } from '../lib/catalog'
+import { LITE } from '../lib/device'
 
 /* ---------------- Hero ---------------- */
 function DoorLeaf() {
@@ -64,7 +65,10 @@ function DoorReveal() {
 }
 
 function Hero() {
-  const { t } = useI18n()
+  return LITE ? <HeroBody /> : <HeroFx />
+}
+
+function HeroFx() {
   const ref = useRef<HTMLElement>(null)
   const { scrollYProgress } = useScroll({ target: ref, offset: ['start start', 'end start'] })
   const yFar = useTransform(scrollYProgress, [0, 1], ['0%', '12%'])
@@ -77,24 +81,33 @@ function Hero() {
   const sx = useSpring(mx, { stiffness: 60, damping: 20 })
   const sy = useSpring(my, { stiffness: 60, damping: 20 })
   const spot = useMotionTemplate`radial-gradient(520px circle at ${sx}% ${sy}%, rgba(255, 190, 100, 0.22), transparent 60%)`
-  const delay = sessionStorage.getItem('ns-loaded') ? 0.2 : 1.8
-
   return (
-    <section
-      ref={ref}
-      className="hero"
+    <HeroBody
+      sectionRef={ref}
+      fx={{ yFar, yMid, yFront, yText, fade, spot }}
       onPointerMove={(e) => {
         const r = e.currentTarget.getBoundingClientRect()
         mx.set(((e.clientX - r.left) / r.width) * 100)
         my.set(((e.clientY - r.top) / r.height) * 100)
       }}
-    >
+    />
+  )
+}
+
+type HeroFxValues = { yFar: MotionValue<string>; yMid: MotionValue<string>; yFront: MotionValue<string>; yText: MotionValue<string>; fade: MotionValue<number>; spot: MotionValue<string> }
+
+function HeroBody({ sectionRef, fx, onPointerMove }: { sectionRef?: RefObject<HTMLElement | null>; fx?: HeroFxValues; onPointerMove?: (e: PointerEvent<HTMLElement>) => void }) {
+  const { t } = useI18n()
+  const delay = sessionStorage.getItem('ns-loaded') ? 0.2 : 1.8
+
+  return (
+    <section ref={sectionRef} className="hero" onPointerMove={onPointerMove}>
       <Kolam className="hero-kolam" />
-      <motion.div className="hero-layer" style={{ y: yFar }}><Gopurams className="hero-gopurams" layer="far" /></motion.div>
-      <motion.div className="hero-layer" style={{ y: yMid }}><Gopurams className="hero-gopurams" layer="mid" /></motion.div>
-      <motion.div className="hero-spot" style={{ background: spot }} />
-      <Petals />
-      <motion.div className="container hero-inner" style={{ y: yText, opacity: fade }}>
+      <motion.div className="hero-layer" style={{ y: fx?.yFar }}><Gopurams className="hero-gopurams" layer="far" /></motion.div>
+      <motion.div className="hero-layer" style={{ y: fx?.yMid }}><Gopurams className="hero-gopurams" layer="mid" /></motion.div>
+      {fx && <motion.div className="hero-spot" style={{ background: fx.spot }} />}
+      <Petals count={LITE ? 12 : 34} />
+      <motion.div className="container hero-inner" style={{ y: fx?.yText, opacity: fx?.fade }}>
         <div>
           <motion.span className="eyebrow" initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ delay, duration: 0.8 }}>
             {t('heroEyebrow')}
@@ -118,7 +131,7 @@ function Hero() {
         </div>
         <DoorReveal />
       </motion.div>
-      <motion.div className="hero-layer" style={{ y: yFront, zIndex: 2 }}><Gopurams className="hero-gopurams" layer="front" /></motion.div>
+      <motion.div className="hero-layer" style={{ y: fx?.yFront, zIndex: 2 }}><Gopurams className="hero-gopurams" layer="front" /></motion.div>
       <div className="hero-floor" />
       <div className="hero-diya">
         <Diya /><Diya size={64} /><Diya />
@@ -314,8 +327,8 @@ function Heritage() {
     <section className="section section-light heritage">
       <div className="container heritage-grid">
         <div className="heritage-art" ref={ref}>
-          <motion.div className="ring" style={{ rotate: rot }}><Kolam /></motion.div>
-          <motion.div className="emblem" style={{ y }}><NandiEmblem /></motion.div>
+          <motion.div className="ring" style={LITE ? undefined : { rotate: rot }}><Kolam /></motion.div>
+          <motion.div className="emblem" style={LITE ? undefined : { y }}><NandiEmblem /></motion.div>
         </div>
         <Reveal>
           <span className="eyebrow">{t('heritageEyebrow')}</span>

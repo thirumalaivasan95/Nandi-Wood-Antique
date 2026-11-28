@@ -1,11 +1,10 @@
-import { memo, useId, type ReactNode } from 'react'
+import { memo, useEffect, useId, useRef, useState, type ReactNode } from 'react'
 import type { Motif } from '../lib/catalog'
+import { LITE } from '../lib/device'
 
 type Ids = { L: string; G: string; K: string; M: string }
 const D = '#2a1408'
 const S = { fill: 'none', stroke: '#4a2610', strokeWidth: 1.4 } as const
-
-const LITE = typeof window !== 'undefined' && window.matchMedia('(hover: none), (pointer: coarse)').matches
 
 const range = (n: number) => Array.from({ length: n }, (_, i) => i)
 const petalD = (len: number, w: number) => `M0 0C${w} ${-len * 0.3} ${w} ${-len * 0.7} 0 ${-len}C${-w} ${-len * 0.7} ${-w} ${-len * 0.3} 0 0Z`
@@ -447,9 +446,18 @@ function CarvedArtBase({ motif, seed = motif, label }: { motif: Motif; seed?: st
   const pal = PALETTES[h % PALETTES.length]
   const ids: Ids = { L: `url(#${M}L)`, G: `url(#${M}G)`, K: `url(#${M}K)`, M }
   const light = { x: 30 + (h % 40), y: 10 + (h % 30) }
+  const ref = useRef<HTMLDivElement>(null)
+  const [shown, setShown] = useState(false)
+  useEffect(() => {
+    const el = ref.current
+    if (!el || shown) return
+    const io = new IntersectionObserver(([e]) => e.isIntersecting && setShown(true), { rootMargin: '300px 300px' })
+    io.observe(el)
+    return () => io.disconnect()
+  }, [shown])
   return (
-    <div className="carved-art" style={{ ['--art-angle' as string]: `${150 + (h % 40)}deg` }} role="img" aria-label={label}>
-      <svg viewBox="0 0 200 240" preserveAspectRatio="xMidYMid meet">
+    <div ref={ref} className="carved-art" style={{ ['--art-angle' as string]: `${150 + (h % 40)}deg` }} role="img" aria-label={label}>
+      {shown && <svg viewBox="0 0 200 240" preserveAspectRatio="xMidYMid meet">
         <defs>
           <linearGradient id={`${M}L`} x1="0" y1="0" x2="0.3" y2="1">
             <stop offset="0" stopColor={pal[0]} />
@@ -480,7 +488,7 @@ function CarvedArtBase({ motif, seed = motif, label }: { motif: Motif; seed?: st
         <rect x="7" y="7" width="186" height="226" rx="10" fill="none" stroke="#c9a24a" strokeOpacity="0.35" strokeWidth="1" />
         <rect x="11" y="11" width="178" height="218" rx="8" fill="none" stroke="#c9a24a" strokeOpacity="0.2" strokeDasharray="2 3" />
         <g filter={LITE ? undefined : `url(#${M}carve)`}>{MOTIFS[motif](ids)}</g>
-      </svg>
+      </svg>}
     </div>
   )
 }

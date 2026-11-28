@@ -94,7 +94,7 @@ export default function CategoryPage() {
           <div>
             <div className="listing-bar">
               <span style={{ fontFamily: 'var(--font-display)' }}>{items.length} {t('results')}</span>
-              <div style={{ display: 'flex', gap: 10 }}>
+              <div className="listing-actions">
                 <button className="btn btn-outline btn-sm filter-toggle" style={{ color: 'var(--teak-800)', borderColor: 'var(--teak-600)', background: 'transparent' }} onClick={() => setFiltersOpen(true)}>{t('filters')}</button>
                 <select value={sort} onChange={(e) => setSort(e.target.value as Sort)} aria-label={t('sortBy')}>
                   <option value="featured">{t('sortBy')}: {t('sortFeatured')}</option>

@@ -1,5 +1,5 @@
 import { AnimatePresence, motion, useMotionValueEvent, useScroll, useSpring } from 'framer-motion'
-import { useEffect, useState } from 'react'
+import { Suspense, useEffect, useState } from 'react'
 import { Outlet, useLocation } from 'react-router-dom'
 import { useI18n } from '../i18n'
 import { site, waLink } from '../lib/catalog'
@@ -34,7 +34,9 @@ export function Layout() {
           exit={{ opacity: 0, y: -12 }}
           transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
         >
-          <Outlet />
+          <Suspense fallback={<div style={{ minHeight: '100vh' }} />}>
+            <Outlet />
+          </Suspense>
         </motion.main>
       </AnimatePresence>
       <Footer />

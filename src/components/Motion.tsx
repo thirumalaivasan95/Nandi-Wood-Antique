@@ -1,5 +1,6 @@
 import { animate, motion, useInView, useMotionValue, useSpring, useTransform, type HTMLMotionProps } from 'framer-motion'
 import { useEffect, useRef, useState, type ReactNode } from 'react'
+import { LITE } from '../lib/device'
 
 export function Reveal({ children, delay = 0, y = 40, ...rest }: HTMLMotionProps<'div'> & { delay?: number; y?: number }) {
   return (
@@ -35,7 +36,15 @@ export const staggerItem = {
 }
 
 /** 3D tilt that follows the pointer – used on cards & niches */
-export function Tilt({ children, className, max = 8, ...rest }: HTMLMotionProps<'div'> & { max?: number }) {
+export function Tilt(props: HTMLMotionProps<'div'> & { max?: number }) {
+  if (LITE) {
+    const { max: _max, ...rest } = props
+    return <motion.div {...rest} />
+  }
+  return <TiltFx {...props} />
+}
+
+function TiltFx({ children, className, max = 8, ...rest }: HTMLMotionProps<'div'> & { max?: number }) {
   const ref = useRef<HTMLDivElement>(null)
   const px = useMotionValue(0.5)
   const py = useMotionValue(0.5)

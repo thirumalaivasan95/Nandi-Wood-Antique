@@ -1,16 +1,18 @@
+import { lazy } from 'react'
 import { BrowserRouter, Route, Routes } from 'react-router-dom'
 import { Layout } from './components/Layout'
 import { I18nProvider } from './i18n'
-import About from './pages/About'
-import Category from './pages/Category'
-import Contact from './pages/Contact'
-import CustomOrder from './pages/CustomOrder'
 import Home from './pages/Home'
-import NotFound from './pages/NotFound'
-import Product from './pages/Product'
-import Search from './pages/Search'
-import Wishlist from './pages/Wishlist'
 import { ShopProvider } from './store/shop'
+
+const About = lazy(() => import('./pages/About'))
+const Category = lazy(() => import('./pages/Category'))
+const Contact = lazy(() => import('./pages/Contact'))
+const CustomOrder = lazy(() => import('./pages/CustomOrder'))
+const NotFound = lazy(() => import('./pages/NotFound'))
+const Product = lazy(() => import('./pages/Product'))
+const Search = lazy(() => import('./pages/Search'))
+const Wishlist = lazy(() => import('./pages/Wishlist'))
 
 export default function App() {
   return (

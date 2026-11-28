@@ -1,10 +1,11 @@
 import { useId, type CSSProperties } from 'react'
 
-/* ---------- Brand logo (replace public/images/logo.png to change it) ---------- */
+/* ---------- Brand logo (replace public/images/logo.webp + logo-192.webp to change it) ---------- */
 export function NandiEmblem({ className, style, small = false }: { className?: string; style?: CSSProperties; small?: boolean }) {
   return (
     <img
-      src={small ? '/images/logo-192.png' : '/images/logo.png'}
+      src={small ? '/images/logo-192.webp' : '/images/logo.webp'}
+      decoding="async"
       alt="Nandi Wood Antique logo"
       className={className}
       style={{ borderRadius: '50%', aspectRatio: '1', objectFit: 'contain', ...style }}
